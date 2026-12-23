@@ -865,6 +865,123 @@
       .location-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; }
     }
 
+    /* ========== 브랜드 소개 ========== */
+    .about { background: var(--ivory); }
+    .about-head { max-width: 720px; }
+
+    .section-eyebrow {
+      margin: 0 0 10px;
+      font-family: "Bodoni Moda", "Didot", "Times New Roman", serif;
+      font-size: 12.5px;
+      font-weight: 500;
+      line-height: 1.4;
+      letter-spacing: 0.22em;
+      color: var(--bronze);
+    }
+
+    .about-head .section-lead { font-size: 15.5px; }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 28px;
+    }
+    .about-grid > div { min-width: 0; }
+
+    .about-story {
+      display: grid;
+      gap: 14px;
+      align-content: start;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      font-size: 15px;
+      line-height: 1.9;
+      color: var(--muted);
+    }
+    .about-story p { margin: 0; }
+    .about-story .about-signature {
+      margin-top: 4px;
+      font-family: "Hahmlet", "Nanum Myeongjo", Georgia, serif;
+      font-weight: 400;
+      font-size: 17.5px;
+      line-height: 1.75;
+      letter-spacing: -0.01em;
+      color: var(--espresso);
+    }
+
+    .about-panel {
+      padding: 26px 22px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+
+    .about-subtitle {
+      margin: 0 0 12px;
+      font-family: "Hahmlet", "Nanum Myeongjo", Georgia, serif;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 1.4;
+      letter-spacing: -0.01em;
+      color: var(--espresso);
+    }
+
+    .about-services {
+      list-style: none;
+      margin: 0 0 26px;
+      padding: 0 0 24px;
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      gap: 8px;
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--espresso-soft);
+    }
+    .about-services li {
+      position: relative;
+      padding-left: 16px;
+    }
+    .about-services li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.72em;
+      width: 7px;
+      height: 1px;
+      background: var(--bronze);
+    }
+
+    .about-info {
+      display: grid;
+      gap: 8px;
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .about-info div { display: flex; gap: 12px; }
+    .about-info dt {
+      flex-shrink: 0;
+      min-width: 76px;
+      font-weight: 600;
+      color: var(--bronze-deep);
+    }
+    .about-info dd { margin: 0; }
+    .about-info a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      color: var(--espresso);
+    }
+
+    @media (min-width: 900px) {
+      .about-grid {
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+        gap: 64px;
+        align-items: start;
+      }
+      .about-panel { padding: 32px 30px; }
+    }
+
     /* ========== 푸터 ========== */
     .site-footer {
       padding: 40px 0 36px;
@@ -971,6 +1088,7 @@
         <span class="brand-sub">HAIR SALON · LOTTE MALL SUJI</span>
       </a>
       <nav class="primary-nav" aria-label="주요 메뉴">
+        <a href="#about">소개</a>
         <a href="#signature">시그니처</a>
         <a href="#gallery">공간</a>
         <a href="#reservation">예약 안내</a>
@@ -1011,6 +1129,65 @@
       <figure class="hero-media">
         <img src="images/exterior.jpg" alt="롯데몰 수지점 5층 에코쟈뎅X은우 매장 외관 — 블랙 프레임 유리벽과 ECO JARDIN X EUNWOO 간판" width="1280" height="960" fetchpriority="high">
       </figure>
+    </section>
+
+    <!-- ========== 브랜드 소개 ========== -->
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head about-head">
+          <p class="section-eyebrow">ABOUT</p>
+          <h2 class="section-title" id="about-title">당신에게 어울리는 아름다움, 에코쟈뎅X은우 롯데몰 수지점입니다.</h2>
+          <p class="section-lead">성복역과 연결된 롯데몰 수지점 5층 515호에 위치하고 있으며, 편리한 교통과 주차 환경에서 헤어 서비스를 받으실 수 있습니다.</p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-story">
+            <p>고객 한 분 한 분의 얼굴형, 두상, 모질, 라이프스타일을 고려하여 일상에서도 손질하기 편하고 자연스러운 헤어스타일을 디자인합니다.</p>
+            <p>특히 여성 부분가발은 단순한 가발 판매가 아닌, 원장의 직접적인 디자인과 커트, 펌, 컬러를 통해 기존 모발과 자연스럽게 어우러지는 맞춤형 스타일을 완성합니다.</p>
+            <p>아름다움은 단순히 머리를 바꾸는 것이 아니라, 나에게 가장 잘 어울리는 모습을 찾아가는 과정이라고 생각합니다.</p>
+            <p class="about-signature">정성을 담은 기술과 진심 어린 서비스로 고객님의 아름다운 일상을 함께하겠습니다.</p>
+          </div>
+
+          <div class="about-panel">
+            <h3 class="about-subtitle">전문 시술 분야</h3>
+            <ul class="about-services">
+              <li>레이어드컷 및 맞춤형 헤어 디자인</li>
+              <li>빌드펌, c컬펌, 열펌 및 볼륨 디자인</li>
+              <li>밝은 새치염색 및 맞춤 컬러</li>
+              <li>여성 부분가발 및 정수리 가발</li>
+              <li>모발 클리닉 및 손상모 케어</li>
+            </ul>
+
+            <h3 class="about-subtitle">매장 이용 안내</h3>
+            <dl class="about-info">
+              <div>
+                <dt>위치</dt>
+                <dd>경기도 용인시 수지구 성복2로 38, 롯데몰 수지점 5층 515호</dd>
+              </div>
+              <div>
+                <dt>교통</dt>
+                <dd>신분당선 성복역 연결</dd>
+              </div>
+              <div>
+                <dt>주차</dt>
+                <dd>롯데몰 주차장 이용</dd>
+              </div>
+              <div>
+                <dt>영업시간</dt>
+                <dd>월요일~토요일 10:00~19:30</dd>
+              </div>
+              <div>
+                <dt>정기휴무</dt>
+                <dd>매주 일요일</dd>
+              </div>
+              <div>
+                <dt>예약 및 상담</dt>
+                <dd>네이버 예약 또는 <a href="tel:031-5174-4812">031-5174-4812</a></dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- ========== 시그니처 시술 ========== -->
